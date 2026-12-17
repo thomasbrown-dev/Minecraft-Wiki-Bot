@@ -21,7 +21,13 @@ Minecraft writes every chat message to `latest.log`. The bot:
 
 ## Getting started
 
-**Requirements:** Python 3.9+ and Minecraft Java Edition. Built and used on Windows. The macOS and Linux log locations are supported but have not been tested.
+**Requirements:** Python 3.9+ and Minecraft Java Edition. Works with the latest Minecraft version. Built and used on Windows. The macOS and Linux log locations are supported but have not been tested.
+
+**Compatibility:** The bot has only been tested with vanilla Minecraft launched from the default launcher. Other launchers (Prism, MultiMC, etc.) and clients might work, but have not been tested. If it doesn't work for you, the bot is most likely looking for `latest.log` in the wrong place. Point it at the folder your game actually uses with the `--log-path` option (see [Options](#options)):
+
+```bash
+python minecraft_wiki_bot.py --log-path "C:\path\to\your\game\logs\latest.log"
+```
 
 ```bash
 pip install -r requirements.txt
